@@ -18,6 +18,8 @@ module.exports = [
         files: typeScriptFiles,
         rules: {
             "no-var": "error",
+            "no-extra-boolean-cast": "off",
+            "no-case-declarations": "off",
             "no-undef-init": "error",
             "no-irregular-whitespace": "error",
             "eqeqeq": ["error", "always"],
