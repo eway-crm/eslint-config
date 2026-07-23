@@ -1,9 +1,14 @@
+const jseslint = require("@eslint/js");
 const tseslintPlugin = require("@typescript-eslint/eslint-plugin");
 const stylisticPlugin = require("@stylistic/eslint-plugin");
 
 const typeScriptFiles = ["**/*.ts", "**/*.tsx", "**/*.mts", "**/*.cts"];
 
 module.exports = [
+    {
+        ...jseslint.configs.recommended,
+        files: typeScriptFiles,
+    },
     ...tseslintPlugin.configs["flat/recommended-type-checked"].map((config) => ({
         ...config,
         files: config.files ?? typeScriptFiles,
