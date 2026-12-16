@@ -1,12 +1,12 @@
 ![eWay-CRM Logo](https://www.eway-crm.com/wp-content/themes/eway/img/email/logo_grey.png)
 # eWay-CRM ESLint Rules for TypeScript
 
-Requires ESLint 9 and the flat config format. For ESLint 8 / `.eslintrc.json`, use version `1.x`.
+Requires ESLint 10, the flat config format and Node.js `^20.19.0`, `^22.13.0` or `>=24`. For ESLint 9, use version `2.x`. For ESLint 8 / `.eslintrc.json`, use version `1.x`.
 
 ## Installation
 
 ```
-npm i --save-dev eslint@9 @eway-crm/eslint-config
+npm i --save-dev eslint@10 @eway-crm/eslint-config
 ```
 
 ## Configuration
