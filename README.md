@@ -65,10 +65,25 @@ Flat config has no `.eslintignore`. Everything you want skipped must be listed i
 The config ships two blocks: `@eway-crm/eslint-config` (correctness) and `@eway-crm/eslint-config/formatting` (spacing, semicolons, line breaks). If you format with Prettier, drop the second one:
 
 ```js
+const ewayConfig = require('@eway-crm/eslint-config');
+
 module.exports = [
     ...ewayConfig.filter((config) => config.name !== '@eway-crm/eslint-config/formatting'),
+    {
+        languageOptions: {
+            parserOptions: {
+                projectService: true,
+                tsconfigRootDir: __dirname,
+            },
+        },
+    },
+    {
+        ignores: ['dist/**', 'build/**', 'coverage/**'],
+    },
 ];
 ```
+
+In `eslint.config.mjs`, apply the same `filter` to the imported `ewayConfig`.
 
 ## Usage
 

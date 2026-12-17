@@ -61,12 +61,15 @@ module.exports = [
         rules: {
             "@stylistic/member-delimiter-style": "error",
             "@stylistic/semi": ["error"],
-            "@stylistic/object-curly-newline": [
+            "@stylistic/list-style": [
                 "error",
                 {
-                    ObjectExpression: {
-                        multiline: true,
-                        consistent: true,
+                    overrides: {
+                        "()": "off",
+                        "[]": "off",
+                        "{}": "off",
+                        "<>": "off",
+                        ObjectExpression: {},
                     },
                 },
             ],
